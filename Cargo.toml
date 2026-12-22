@@ -1,0 +1,13 @@
+[package]
+name = "homer-rust"
+version = "0.1.0"
+edition = "2021"
+description = "Rust migration of the HOMER hotel management system"
+
+[lib]
+name = "homer"
+path = "src/lib.rs"
+
+[[bin]]
+name = "homer"
+path = "src/main.rs"
