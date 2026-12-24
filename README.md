@@ -1,5 +1,7 @@
 # HOMER Rust
 
+[![Rust](https://github.com/virgaramada/homer-rust/actions/workflows/rust.yml/badge.svg)](https://github.com/virgaramada/homer-rust/actions/workflows/rust.yml)
+
 HOMER (Hotel Management Evaluation and Review) is being migrated from its
 legacy Yii/PHP application to Rust. This repository starts the migration with
 a dependency-free hotel domain library and unit-tested workflows.
